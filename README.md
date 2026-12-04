@@ -1,61 +1,29 @@
-# YalaHaji – Hajj & Umrah Resources
+# Hajj & Umrah Checklist
 
-YalaHaji is a dedicated platform for Hajj and Umrah 
-pilgrims, providing pilgrimage preparation resources,
-travel essentials, accessories and practical tools.
+A free, interactive packing checklist for Hajj and Umrah
+pilgrims, including men, women, children, newborns,
+elderly travellers and people with medical needs.
 
-## Official Website
+## Features
 
-🌐 [YalaHaji – Hajj & Umrah Accessories](https://yalahaji.com)
+- Hajj and Umrah checklist selection
+- Personalized packing checklist
+- PDF download
+- Local browser storage
+- Progress tracking
 
-## Free Pilgrimage Tools
+## Free Online Tool
 
-Our goal is to make Hajj and Umrah preparation easier
-for pilgrims worldwide.
+Use the complete interactive checklist:
+[Hajj & Umrah Checklist](https://yalahaji.com/en/hajj-umrah-checklist)
 
-### Planned Tools
+## Additional Resources
 
-- Interactive Hajj & Umrah Checklist
-- Umrah Budget Calculator
-- Hajj Expense Calculator
-- Personalized Packing Checklist
-- Family Pilgrimage Checklist
-- Downloadable PDF Checklists
-- Chrome Browser Extension
-
-## Hajj & Umrah Resources
-
-- [Hajj & Umrah Shop](https://yalahaji.com/en/shop)
+- [Hajj & Umrah Accessories](https://yalahaji.com)
 - [Hajj & Umrah Guides](https://yalahaji.com/en/blog)
-- [Build Your Hajj & Umrah Kit](https://yalahaji.com/en/kit-builder)
+- [Build Your Umrah Kit](https://yalahaji.com/en/kit-builder)
 
-## Who We Support
+## Maintained By
 
-- Male and female pilgrims
-- Families with children
-- Parents travelling with newborns
-- Elderly pilgrims
-- Pilgrims with special medical needs
-- First-time Hajj and Umrah travellers
-
-## About YalaHaji
-
-YalaHaji is a brand of BRYNSTACK (PRIVATE) LIMITED,
-dedicated to making pilgrimage preparation more
-accessible, convenient and organized.
-
-## Connect With Us
-
-- Website: https://yalahaji.com
-- WhatsApp: +92 310 3087086
-
-## Contributions
-
-Community contributions, suggestions and improvements
-are welcome.
-
-## Keywords
-
-Hajj, Umrah, Hajj Checklist, Umrah Checklist,
-Pilgrimage Preparation, Ihram, Hajj Accessories,
-Umrah Accessories, Hajj Packing List, YalaHaji.
+[YalaHaji](https://yalahaji.com) — Hajj & Umrah
+accessories and pilgrimage preparation resources.
